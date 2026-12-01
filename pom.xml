@@ -39,22 +39,22 @@
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<lombok.version>1.18.42</lombok.version>
-		<record.builder.version>51</record.builder.version>
-		<java.version>25</java.version>
+		<lombok.version>1.18.48</lombok.version>
+		<record.builder.version>53</record.builder.version>
+		<java.version>27</java.version>
 	</properties>
 
 	<dependencies>
 		<dependency>
 			<groupId>org.jooq</groupId>
 			<artifactId>jool</artifactId>
-			<version>0.9.15</version>
+			<version>0.9.16</version>
 		</dependency>
 
 		<dependency>
 			<groupId>one.util</groupId>
 			<artifactId>streamex</artifactId>
-			<version>0.8.1</version>
+			<version>0.9.0</version>
 		</dependency>
 
 		<dependency>
@@ -66,7 +66,7 @@
 		<dependency>
 			<groupId>it.unimi.dsi</groupId>
 			<artifactId>fastutil</artifactId>
-			<version>8.5.12</version>
+			<version>8.5.19</version>
 		</dependency>
 
 		<dependency>
@@ -79,7 +79,7 @@
 		<dependency>
 			<groupId>org.junit.jupiter</groupId>
 			<artifactId>junit-jupiter-api</artifactId>
-			<version>5.9.2</version>
+			<version>5.14.5</version>
 			<scope>test</scope>
 		</dependency>
 	</dependencies>
