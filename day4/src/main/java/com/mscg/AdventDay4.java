@@ -18,14 +18,16 @@ public class AdventDay4
 	private static void part1() throws IOException
 	{
 		try (BufferedReader in = readInput()) {
-			System.out.println("Part 1 - Answer %d".formatted(0));
+			final var scanner = BarcodeScanner.parseInput(in);
+			System.out.println("Part 1 - Answer %d".formatted(scanner.findTotalPrintCost()));
 		}
 	}
 
 	private static void part2() throws IOException
 	{
 		try (BufferedReader in = readInput()) {
-			System.out.println("Part 2 - Answer %d".formatted(0));
+			final var scanner = BarcodeScanner.parseInput(in);
+			System.out.println("Part 2 - Answer %d".formatted(scanner.findGlobalPrintingCost()));
 		}
 	}
 
