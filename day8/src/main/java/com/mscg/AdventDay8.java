@@ -18,14 +18,16 @@ public class AdventDay8
 	private static void part1() throws IOException
 	{
 		try (BufferedReader in = readInput()) {
-			System.out.println("Part 1 - Answer %d".formatted(0));
+			final var passwordManager = PasswordManager.parseInput(in);
+			System.out.println("Part 1 - Answer %s".formatted(passwordManager.buildPassword(0L)));
 		}
 	}
 
 	private static void part2() throws IOException
 	{
 		try (BufferedReader in = readInput()) {
-			System.out.println("Part 2 - Answer %d".formatted(0));
+			final var passwordManager = PasswordManager.parseInput(in);
+			System.out.println("Part 2 - Answer %s".formatted(passwordManager.buildPassword(100_000_000_000_000L)));
 		}
 	}
 
